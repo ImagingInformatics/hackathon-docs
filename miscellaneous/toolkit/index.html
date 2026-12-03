@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>Suggested Tools - SIIM Hackathon Documentation</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Suggested Tools";
+        var mkdocs_page_input_path = "miscellaneous/toolkit.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> SIIM Hackathon Documentation
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption"><span class="caption-text">Getting Started</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../getting-started/hackathon-event/">Hackathon Event</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../getting-started/hackathon-server/">Hackathon Server</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../getting-started/ai-agents/">AI Coding Agents (RSNA 2026)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../getting-started/mod-header/">ModHeader</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../getting-started/slack/">Slack</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">What's new</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../whats-new/2026/">2026</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../whats-new/2025/">2025</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../whats-new/2024/">2024</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../whats-new/2023/">2023</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../whats-new/2022/">2022</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../whats-new/2021/">2021</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">APIs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/fhir-intro/">FHIR Intro</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/fhircast-and-cds-hooks/">FHIR-related Technologies</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/dicom-web-intro/">DICOMweb Intro</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/dicom-web-stow/">DICOMweb STOW</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/dicom-to-jpg-png/">DICOM to JPG/PNG</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/generative-ai/">Generative AI</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/ethereum-blockchain-intro/">Ethereum Intro</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../apis/other-apis-and-standards/">Other APIs/Standards</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Image Archives</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../imaging/orthanc/">Orthanc</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../imaging/dcm4che/">DCM4CHE</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Miscellaneous</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../dicom-resources/">DICOM Resources</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ides/">IDE's</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../docker/">Docker</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../data-sets/">Data Sets</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Suggested Tools</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#hl7-v2">HL7 v2</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#python-hl7">python-hl7</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#hl7bridge">hl7bridge</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fhir">FHIR</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#hapi-fhir">HAPI FHIR</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#fhirresources">fhir.resources</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#fhir-validator">FHIR Validator</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#smart-on-fhir">SMART on FHIR</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#inferno">Inferno</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ehr-sandbox">EHR sandbox</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#wintehr">WintEHR</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#imaging">Imaging</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#ohif-viewer">OHIF Viewer</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#dicomweb-client">dicomweb-client</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#highdicom">highdicom</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#rsna-anonymizer">RSNA Anonymizer</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ai">AI</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#monai">MONAI</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#testing-apis">Testing APIs</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#bruno">Bruno</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../contributing/">Contributing</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">SIIM Hackathon Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Miscellaneous</li>
+      <li class="breadcrumb-item active">Suggested Tools</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/ImagingInformatics/hackathon-docs/edit/main/miscellaneous/toolkit.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="suggested-tools">Suggested Tools</h1>
+<p>Open source tools that work well with the hackathon server (HAPI FHIR, Orthanc and DICOMweb) and the HL7 v2 side of
+radiology. All of them are free. Use synthetic data only, like everything else on the server.</p>
+<p>For DICOM libraries (pydicom, pynetdicom, dcmtk, dcm4che) see <a href="../dicom-resources/">DICOM Resources</a>.</p>
+<h2 id="hl7-v2">HL7 v2</h2>
+<h3 id="python-hl7"><a href="https://github.com/johnpaulett/python-hl7">python-hl7</a></h3>
+<p>A simple, well tested Python library for parsing HL7 v2 messages into Python objects. It also has an MLLP client for
+sending messages. <code>pip install hl7</code>. Docs: <a href="https://python-hl7.readthedocs.io/">python-hl7.readthedocs.io</a></p>
+<h3 id="hl7bridge"><a href="https://github.com/tlo1216/hl7bridge">hl7bridge</a></h3>
+<p>An HL7 v2, DICOM and FHIR toolkit for radiology. It runs an MLLP listener, explains a message field by field, sends
+and replays messages, maps ADT, orders and results to FHIR Bundles, and can generate a full synthetic day of HL7
+traffic to test against. <code>pip install hl7bridge</code></p>
+<h2 id="fhir">FHIR</h2>
+<h3 id="hapi-fhir"><a href="https://hapifhir.io/">HAPI FHIR</a></h3>
+<p>The server behind the hackathon FHIR endpoints. Its docs are the best reference for search parameters, paging and
+what the server supports.</p>
+<h3 id="fhirresources"><a href="https://github.com/nazrulworld/fhir.resources">fhir.resources</a></h3>
+<p>Python models for FHIR resources (R4B and R5), handy for building or checking resources before you POST them.</p>
+<h3 id="fhir-validator"><a href="https://validator.fhir.org/">FHIR Validator</a></h3>
+<p>Paste a resource and see whether it is valid FHIR before you send it to the server.</p>
+<h3 id="smart-on-fhir"><a href="https://docs.smarthealthit.org/">SMART on FHIR</a></h3>
+<p>Client libraries and docs for apps that launch from an EHR. The <a href="https://launch.smarthealthit.org/">SMART App Launcher</a>
+lets you test a launch without a real EHR.</p>
+<h3 id="inferno"><a href="https://inferno.healthit.gov/">Inferno</a></h3>
+<p>Test kits that check a FHIR server or app against the US Core and SMART specs.</p>
+<h2 id="ehr-sandbox">EHR sandbox</h2>
+<h3 id="wintehr"><a href="https://github.com/ultraub/WintEHR">WintEHR</a></h3>
+<p>A hackable, FHIR-native teaching EHR with Synthea patients: chart review, orders through pharmacy, CDS Hooks, results
+and a DICOM viewer, all on a real HAPI FHIR server. Good for seeing how a whole workflow lands in FHIR, or as a
+starting point for an EHR-facing project.</p>
+<h2 id="imaging">Imaging</h2>
+<h3 id="ohif-viewer"><a href="https://github.com/OHIF/Viewers">OHIF Viewer</a></h3>
+<p>Web based DICOM viewer that works with DICOMweb, built on <a href="https://www.cornerstonejs.org/">Cornerstone</a>.</p>
+<h3 id="dicomweb-client"><a href="https://github.com/ImagingDataCommons/dicomweb-client">dicomweb-client</a></h3>
+<p>Python client for DICOMweb (QIDO, WADO and STOW). An easy way to search and pull studies from the hackathon
+DICOMweb endpoint.</p>
+<h3 id="highdicom"><a href="https://github.com/ImagingDataCommons/highdicom">highdicom</a></h3>
+<p>Python library for creating and reading DICOM Segmentations and Structured Reports. Useful if your project stores
+AI results back as DICOM.</p>
+<h3 id="rsna-anonymizer"><a href="https://github.com/RSNA/anonymizer">RSNA Anonymizer</a></h3>
+<p>RSNA's open source DICOM de-identification tool. Bonus points for thinking about de-identification in your project.</p>
+<h2 id="ai">AI</h2>
+<h3 id="monai"><a href="https://github.com/Project-MONAI/MONAI">MONAI</a></h3>
+<p>PyTorch based framework for medical imaging AI, with pretrained models and MONAI Label for annotation.</p>
+<p>See also <a href="../../apis/generative-ai/">Generative AI</a> and <a href="../../apis/other-apis-and-standards/">Other APIs/Standards</a>.</p>
+<h2 id="testing-apis">Testing APIs</h2>
+<h3 id="bruno"><a href="https://www.usebruno.com/">Bruno</a></h3>
+<p>Open source API client (like Postman) for trying FHIR and DICOMweb calls. Add your API key header once per collection.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../data-sets/" class="btn btn-neutral float-left" title="Data Sets"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../contributing/" class="btn btn-neutral float-right" title="Contributing">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+      <p>Questions or problems? Contact Thomas O'Sullivan (<a href="https://www.linkedin.com/in/thomas-osullivan-871790152">LinkedIn</a>) at <a href="mailto:Thomas.Liam.OSullivan@gmail.com">Thomas.Liam.OSullivan@gmail.com</a> (<code>@TomO</code> on the Hackathon Slack), or <a href="https://github.com/ImagingInformatics/hackathon-docs/issues">open an issue on GitHub</a>.</p>
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/ImagingInformatics/hackathon-docs/" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../data-sets/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../contributing/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
