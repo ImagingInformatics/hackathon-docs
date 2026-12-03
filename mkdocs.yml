@@ -37,6 +37,7 @@ nav:
         - IDE's: miscellaneous/ides.md
         - Docker: miscellaneous/docker.md
         - Data Sets: miscellaneous/data-sets.md
+        - Suggested Tools: miscellaneous/toolkit.md
         - Contributing: miscellaneous/contributing.md
 plugins:
   - same-dir
